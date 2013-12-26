@@ -1,7 +1,7 @@
 This page lists the various LPUs and hubs in the fly brain with links to Neurokernel-based
 models that account for each LPU or hub.
 
-* (AL, Antennal Lobe)[https://github.com/neurokernel/neurokernel/tree/master/examples/olfaction]
+* [AL, Antennal Lobe](https://github.com/neurokernel/neurokernel/tree/master/examples/olfaction)
 * AMMC, Antennal Mechanosensory and Motor Center
 * Cal, Calyx
 * CCP, Caudalcentral Protocerebrum
@@ -18,9 +18,9 @@ models that account for each LPU or hub.
 * Lob, Lobula
 * LoP, Lobula Plate
 * Lat Tri, Lateral Triangle
-* (Lam, Lamina)[https://github.com/neurokernel/neurokernel/tree/master/examples/vision]
+* [Lam, Lamina](https://github.com/neurokernel/neurokernel/tree/master/examples/vision)
 * MB, Mushroom Body
-* (Med, Medulla)[https://github.com/neurokernel/neurokernel/tree/master/examples/vision]
+* [Med, Medulla](https://github.com/neurokernel/neurokernel/tree/master/examples/vision)
 * Nod, Noduli
 * OG, Optic Glomerulus
 * OPTU, Optic Tubercle
