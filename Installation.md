@@ -14,6 +14,8 @@ $ git clone https://github.com/neurokernel/neurokernel.git
 It is recommended that Neurokernel be installed in a [virtualenv](http://www.virtualenv.org). Create a virtualenv and install [numpy](http://www.numpy.org) manually:
 
 ```
+$ pwd
+/home/username
 $ virtualenv NK
 ...
 $ ./NK/bin pip install numpy
@@ -24,4 +26,13 @@ Once numpy is in place, run Neurokernel's installation script; it should automat
 ```
 $ cd neurokernel/
 $ ../NK/bin/python setup.py install
+```
+
+You should now be able to run the examples using the virtualenv. For instance:
+
+```
+$ pwd
+/home/username/neurokernel
+$ cd examples/intro
+$ ~/NK/bin/python intro_demo.py
 ```
