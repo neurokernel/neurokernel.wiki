@@ -10,7 +10,7 @@ The optional argument `--pylab inline` enables figures generated using [Matplotl
 
     $ nohup ipython notebook --pylab inline &
 
-By default, the IPython notebook server is run on port _8888_. We can change the port number used to any other available port number _XXXX_ either by starting the server with the `--port XXXX` option or by creating a custom profile of the IPython notebook that specifies the port number to use. To create a profile for the notebook server, run the following command:
+By default, the IPython notebook server is run on port 8888. We can change the port number used to any other available port number XXXX either by starting the server with the `--port XXXX` option or by creating a custom profile of the IPython notebook that specifies the port number to use. To create a profile for the notebook server, run the following command:
 
     $ ipython profile create nbserver
 
@@ -18,15 +18,12 @@ A file named `ipython_notebook_config.py` will be created in `$HOME/.ipython/pro
 
     #c.NotebookApp.port = 8888
 
-and replace _8888_ with your preferred number. More details about customizing the IPython notebook are available  [here](http://ipython.org/ipython-doc/stable/interactive/public_server.html).
+and replace 8888 with your preferred number. More details about customizing the IPython notebook are available  [here](http://ipython.org/ipython-doc/stable/interactive/public_server.html).
 
-### Accessing the IPython Notebook via SSH Tunnel ###
-Most of the time, people perform computation tasks on remote clusters, and use X window system to render GUI on a local machine. Since IPython notebook is web-based, one can simply resolve the rendering issue by creating an SSH tunnel from one's local machine to a remote cluster that forwards connections from one's local machine to whatever port is being used by the IPython notebook server instance running on a remote cluster. To establish SSH tunnel, run `SSH` with the `-L` flag,
+### Accessing the IPython Notebook via an SSH Tunnel ###
+To securely access an IPython notebook server running on a host that is only accessible with `ssh`, one can
+set up an ssh tunnel that will create a secure connection between the host and one's web browser. If one has access to a command-line `ssh` client (e.g., on Linux or MacOS X), one may set up a tunnel as follows: 
 
     $ ssh -L remoteport:localhost:localport the.remote.cluster
 
-For example, suppose we want to forward port _9999_ from a local machine to port _8888_ on the remote machine xxx.yyy.zzz which runs an IPython notebook server on port _8888_, type
-
-    $ ssh -L 8888:localhost:9999 xxx.yyy.zzz
-
-Then navigate to `localhost:9999` (or `127.0.0.1:9999`) to access notebooks on the remote machine.
+`remoteport` should be set to whatever port the IPython notebook server is using on the remote host; `localport` may be an available port on one's computer. Once the tunnel has been established, one can access the IPython notebook server by directing one's web browser to the URI `http://localhost:localport` or `http://127.0.0.1:localport`. One can also set up a tunnel using many graphical `ssh` clients like PuTTY. 
