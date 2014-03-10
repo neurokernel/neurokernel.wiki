@@ -1,7 +1,7 @@
 The [IPython notebook](http://ipython.org/notebook) is a web-based interactive Python environment which allows users to execute code, display text and mathematical equations, and plot figures in a single page. The 
 Neurokernel source code includes several notebooks that illustrate how to run various neural circuit demos that make use of Neurokernel's API. 
 
-### Start IPython Notebook Server ###
+### Starting the IPython Notebook Server ###
 Assuming that IPython has been correctly installed, one may start a notebook server from the command line as follows:
 
     $ ipython notebook --pylab inline
