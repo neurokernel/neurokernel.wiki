@@ -20,7 +20,7 @@ A file named `ipython_notebook_config.py` will be created in `$HOME/.ipython/pro
 
 and replace 8888 with your preferred number. More details about customizing the IPython notebook are available  [here](http://ipython.org/ipython-doc/stable/interactive/public_server.html).
 
-### Accessing the IPython Notebook via an SSH Tunnel ###
+### Accessing the Notebook Server via an SSH Tunnel ###
 To securely access an IPython notebook server running on a host that is only accessible with `ssh`, one can
 set up an ssh tunnel that will create a secure connection between the host and one's web browser. If one has access to a command-line `ssh` client (e.g., on Linux or MacOS X), one may set up a tunnel as follows: 
 
