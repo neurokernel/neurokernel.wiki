@@ -24,6 +24,6 @@ and replace 8888 with your preferred number. More details about customizing the 
 To securely access an IPython notebook server running on a host that is only accessible with `ssh`, one can
 set up an ssh tunnel that will create a secure connection between the host and one's web browser. If one has access to a command-line `ssh` client (e.g., on Linux or MacOS X), one may set up a tunnel as follows: 
 
-    $ ssh -L remoteport:localhost:localport the.remote.cluster
+    $ ssh -L localport:localhost:remoteport the.remote.cluster
 
-`remoteport` should be set to whatever port the IPython notebook server is using on the remote host; `localport` may be an available port on one's computer. Once the tunnel has been established, one can access the IPython notebook server by directing one's web browser to the URI `http://localhost:localport` or `http://127.0.0.1:localport`. One can also set up a tunnel using many graphical `ssh` clients like PuTTY. 
+`remoteport` should be set to whatever port the IPython notebook server is using on the remote host; `localport` may be an available port on one's computer (the hostname "localhost" should be left as-is in the above command). Once the tunnel has been established, one can access the IPython notebook server by directing one's web browser to the URI `http://localhost:localport` or `http://127.0.0.1:localport`. One can also set up a tunnel using many graphical `ssh` clients like PuTTY. 
