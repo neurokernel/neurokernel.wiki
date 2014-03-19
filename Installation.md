@@ -45,4 +45,4 @@ $ cd ~/
 $ ~/NK/bin/python ./neurokernel/setup.py develop
 ```
 
-This will link the source code in `./neurokernel` into the `NK` virtualenv so that any changes you make to the former can be immediately run in the latter.
+This will link the source code in `./neurokernel` into the `NK` virtualenv so that any changes you make to the former can be immediately run in the latter without having to reinstall the source code.
