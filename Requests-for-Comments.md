@@ -2,6 +2,8 @@ Neurokernel's development makes use of the concept of a Request for Comments (RF
 
 While there is currently no explicit prescribed format for Neurokernel RFCs, it is recommended that they be structured similar to a technical design or research proposal. RFCs should be disseminated in PDF or text format. All RFCs must be released under terms of copyright (e.g., the [Open Publication License](http://www.opencontent.org/openpub/)) that permit public redistribution or be explicitly placed in the public domain.
 
+All RFCs should have a version number with the format X.Y. The initial version number of every RFC should be set to 1.0. If significant changes are made to an RFC, its major version number should be incremented; if minor modifications such as typos or formatting are made, its minor number should be incremented.
+
 If you have written a new RFC, please let the Neurokernel developers know on the project [mailing list](https://lists.columbia.edu/mailman/listinfo/neurokernel-dev) so that it can be posted online and discussed.
  
 Small enhancements to existing Neurokernel features may be submitted as enhancement requests via the project [issue tracker](https://github.com/neurokernel/neurokernel/issues) or mooted on the project [mailing list](https://lists.columbia.edu/mailman/listinfo/neurokernel-dev). 
