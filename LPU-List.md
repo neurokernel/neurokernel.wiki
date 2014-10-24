@@ -1,5 +1,5 @@
 This page lists the various LPUs and hubs in the fly brain with links to Neurokernel-based
-models that account for each LPU or hub.
+models that account for each LPU or hub. The nomenclature follows [Chiang et al., 2011](http://www.cell.com/current-biology/abstract/S0960-9822(10)01522-8):
 
 * [AL, Antennal Lobe](https://github.com/neurokernel/neurokernel/tree/master/examples/olfaction)
 * AMMC, Antennal Mechanosensory and Motor Center
