@@ -1,4 +1,5 @@
 Welcome to the Neurokernel wiki!
 <hr />
-* [[LPU List]]
+* [[Installation]]
 * [[Requests for Comments]]
+* [[LPU List]]
