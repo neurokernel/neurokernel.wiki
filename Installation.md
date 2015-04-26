@@ -2,6 +2,7 @@
 
 Neurokernel requires at least one NVIDIA GPU and CUDA 4.0 or later installed. Some of the examples assume
 the presence of multiple GPUs, but may be modified to use a single GPU at the expense of performance.
+The [mpi](https://github.com/neurokernel/neurokernel/tree/mpi) branch of Neurokernel also requires [OpenMPI](http://www.open-mpi.org) 1.8.4 or later built with CUDA support. 
 
 ### Installation
 
