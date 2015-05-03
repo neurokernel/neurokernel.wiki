@@ -12,7 +12,11 @@ Download the latest Neurokernel code as follows:
 $ git clone https://github.com/neurokernel/neurokernel.git
 ```
 
-It is recommended that Neurokernel be installed in a [virtualenv](http://www.virtualenv.org). Create a virtualenv and install several required dependencies:
+Since Neurokernel requires a fair number of additional packages to run, it is recommended that it either be installed in a [virtualenv](http://www.virtualenv.org) or [conda](http://conda.io) environment. Follow the relevant instructions below.
+
+#### Virtualenv
+
+Create a new virtualenv and install several required dependencies:
 
 ```
 $ pwd
@@ -22,12 +26,13 @@ $ virtualenv NK
 $ ./NK/bin pip install cython numpy numexpr tables
 ```
 
-Once these have been installed, install Neurokernel using `pip`; it should automatically download and install other Python dependencies:
+Once these have been installed, install Neurokernel by running its `setup.py` script; this will automatically download and install the remaining dependencies:
 
 ```
-$ ~/NK/bin/pip install -e git+./neurokernel#egg=neurokernel
+$ ~/NK/bin/python ~/neurokernel/setup.py develop
 ```
 
+This will link the source code in `~/neurokernel` into the `NK` virtualenv so that any changes you make to the former can be immediately run in the latter without having to reinstall the source code.
 You should now be able to run the examples using the virtualenv. For instance:
 
 ```
@@ -37,13 +42,38 @@ $ cd examples/intro
 $ ~/NK/bin/python intro_demo.py
 ```
 
-### Development
+#### Conda
 
-If you wish to try modifying Neurokernel's core classes, it's best to install the code as follows:
+_Note that conda packages are currently only available for 64-bit Ubuntu 14.04._
+
+First, install the `libibverbs1`, `libnuma1`, `libpmi0`, and `libtorque2` packages; these are required by the conda OpenMPI package.
+
+Install conda by either installing [Anaconda](https://store.continuum.io/cshop/anaconda/) or [Miniconda](http://conda.pydata.org/miniconda.html) and create an (almost) empty conda environment:
 
 ```
-$ cd ~/
-$ ~/NK/bin/python ./neurokernel/setup.py develop
+conda create -n NK system
 ```
 
-This will link the source code in `./neurokernel` into the `NK` virtualenv so that any changes you make to the former can be immediately run in the latter without having to reinstall the source code.
+Make sure that your `~/.condarc` file contains the following so that conda can find the packages required by
+Neurokernel:
+
+```
+channels:
+- https://conda.binstar.org/neurokernel/channel/ubuntu1404
+- defaults
+```
+
+Activate the new conda environment and install the `neurokernel_deps` package; this will automatically install all of the other packages required by Neurokernel:
+
+```
+source activate NK
+conda install neurokernel_deps
+```
+
+Install Neurokernel in the conda environment as follows:
+
+```
+python ~/neurokernel/setup.py develop
+```
+
+This will link the source code in `~/neurokernel` into the `NK` conda environment so that any changes you make to the former can be immediately run in the latter without having to reinstall the source code.
