@@ -23,7 +23,7 @@ $ pwd
 /home/username
 $ virtualenv NK
 ...
-$ ./NK/bin pip install cython numpy numexpr tables
+$ ./NK/bin/pip install cython numpy numexpr tables
 ```
 
 Once these have been installed, install Neurokernel by running its `setup.py` script; this will automatically download and install the remaining dependencies:
