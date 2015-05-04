@@ -46,7 +46,7 @@ $ ~/NK/bin/python intro_demo.py
 
 _Note that conda packages are currently only available for 64-bit Ubuntu 14.04._
 
-First, install the `libibverbs1`, `libnuma1`, `libpmi0`, `libslurm26`, and `libtorque2` packages; these are required by the conda OpenMPI package.
+First, install the `libibverbs1`, `libnuma1`, `libpmi0`, `libslurm26`, and `libtorque2` packages; these are required by the conda OpenMPI package. You also need to make sure that CUDA has been installed in `/usr/local/cuda`.
 
 Install conda by either installing [Anaconda](https://store.continuum.io/cshop/anaconda/) or [Miniconda](http://conda.pydata.org/miniconda.html) and create an (almost) empty conda environment:
 
