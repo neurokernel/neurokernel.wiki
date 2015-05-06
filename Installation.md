@@ -73,7 +73,8 @@ conda install neurokernel_deps
 Install Neurokernel in the conda environment as follows:
 
 ```
-python ~/neurokernel/setup.py develop
+cd ~/neurokernel
+python setup.py develop
 ```
 
 This will link the source code in `~/neurokernel` into the `NK` conda environment so that any changes you make to the former can be immediately run in the latter without having to reinstall the source code.
