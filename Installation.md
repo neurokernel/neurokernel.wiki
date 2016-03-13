@@ -1,1 +1,1 @@
-See the instructions in [README.rst](https://github.com/neurokernel/neurokernel).
+See the instructions in the Neurokernel [README.rst](https://github.com/neurokernel/neurokernel) and the Neurodriver [README.rst](https://github.com/neurokernel/neurodriver).
